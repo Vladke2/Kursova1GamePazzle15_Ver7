@@ -1,0 +1,178 @@
+[
+  {
+    "Name": "1",
+    "Password": "1111",
+    "BestTime": 9100,
+    "BestMoves": 7,
+    "WinsPerSize": {
+      "3": 6,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1
+    },
+    "BestTimePerSize": {
+      "3": 21600,
+      "4": 1050225,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1
+    },
+    "BestMovesPerSize": {
+      "3": 39,
+      "4": 208
+    },
+    "StartedPerSize": {
+      "4": 4,
+      "3": 4
+    },
+    "HasSavedGame": false,
+    "SavedSize": 4,
+    "SavedMoves": 0,
+    "SavedTime": 35346,
+    "SavedBoard": [
+      9,
+      4,
+      13,
+      12,
+      14,
+      7,
+      2,
+      5,
+      10,
+      3,
+      6,
+      15,
+      1,
+      8,
+      0,
+      11
+    ]
+  },
+  {
+    "Name": "3",
+    "Password": "3333",
+    "BestTime": 29001,
+    "BestMoves": 40,
+    "WinsPerSize": {
+      "3": 1
+    },
+    "BestTimePerSize": {
+      "3": 29001
+    },
+    "BestMovesPerSize": {
+      "3": 40
+    },
+    "StartedPerSize": {},
+    "HasSavedGame": false,
+    "SavedSize": 0,
+    "SavedMoves": 0,
+    "SavedTime": 0,
+    "SavedBoard": []
+  },
+  {
+    "Name": "4",
+    "Password": "4444",
+    "BestTime": 1307,
+    "BestMoves": 3,
+    "WinsPerSize": {
+      "3": 2
+    },
+    "BestTimePerSize": {
+      "3": 15291
+    },
+    "BestMovesPerSize": {
+      "3": 20
+    },
+    "StartedPerSize": {},
+    "HasSavedGame": false,
+    "SavedSize": 3,
+    "SavedMoves": 0,
+    "SavedTime": 988,
+    "SavedBoard": [
+      1,
+      3,
+      5,
+      4,
+      2,
+      6,
+      7,
+      0,
+      8
+    ]
+  },
+  {
+    "Name": "5",
+    "Password": "5555",
+    "BestTime": 35885,
+    "BestMoves": 58,
+    "WinsPerSize": {
+      "3": 1
+    },
+    "BestTimePerSize": {},
+    "BestMovesPerSize": {},
+    "StartedPerSize": {},
+    "HasSavedGame": false,
+    "SavedSize": 0,
+    "SavedMoves": 0,
+    "SavedTime": 0,
+    "SavedBoard": []
+  },
+  {
+    "Name": "2",
+    "Password": "2222",
+    "BestTime": 18348,
+    "BestMoves": 31,
+    "WinsPerSize": {
+      "3": 1
+    },
+    "BestTimePerSize": {
+      "3": 18348
+    },
+    "BestMovesPerSize": {
+      "3": 31
+    },
+    "StartedPerSize": {},
+    "HasSavedGame": false,
+    "SavedSize": 4,
+    "SavedMoves": 0,
+    "SavedTime": 2164,
+    "SavedBoard": [
+      4,
+      5,
+      11,
+      12,
+      6,
+      0,
+      1,
+      10,
+      9,
+      8,
+      2,
+      3,
+      14,
+      13,
+      7,
+      15
+    ]
+  },
+  {
+    "Name": "11",
+    "Password": "1111",
+    "BestTime": 0,
+    "BestMoves": 0,
+    "WinsPerSize": {},
+    "BestTimePerSize": {},
+    "BestMovesPerSize": {},
+    "StartedPerSize": {},
+    "HasSavedGame": false,
+    "SavedSize": 0,
+    "SavedMoves": 0,
+    "SavedTime": 0,
+    "SavedBoard": []
+  }
+]
